@@ -559,7 +559,7 @@ export default function Home() {
                 },
                 {
                   q: "Posso pedir reembolso?",
-                  a: "Sim. Pela política da Hotmart, você tem até 7 dias após a compra para solicitar reembolso integral, sem precisar justificar.",
+                  a: "Sim. Você tem até 7 dias após a compra para solicitar reembolso integral, sem precisar justificar.",
                 },
                 {
                   q: "Qual a diferença entre o MRA 4 e o MRA 10?",
