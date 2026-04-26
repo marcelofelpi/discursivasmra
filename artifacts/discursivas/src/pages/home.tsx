@@ -515,6 +515,76 @@ export default function Home() {
           </div>
         </section>
 
+        {/* FAQ */}
+        <section id="faq" className="py-20 md:py-28 bg-gray-50 border-t border-secondary/10">
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="text-center max-w-3xl mx-auto mb-14">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-xs font-bold uppercase tracking-widest text-primary mb-5">
+                <Sparkles className="h-4 w-4" />
+                Perguntas Frequentes
+              </div>
+              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-secondary mb-6">Tire suas dúvidas antes de começar</h2>
+              <p className="text-lg text-secondary/70 leading-relaxed">
+                Reunimos as perguntas mais comuns dos candidatos para você decidir com tranquilidade.
+              </p>
+            </div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.5 }}
+              className="max-w-3xl mx-auto space-y-4"
+            >
+              {[
+                {
+                  q: "Em quanto tempo recebo a correção da minha redação?",
+                  a: "As correções são devolvidas em até 72 horas úteis após o envio. Quem está no plano MRA 10 tem prioridade na fila de correção.",
+                },
+                {
+                  q: "Como envio minha redação para correção?",
+                  a: "Após a contratação, você recebe as instruções por e-mail e pelo WhatsApp. As redações podem ser enviadas digitadas ou em foto/PDF do manuscrito — exatamente como você fará na prova.",
+                },
+                {
+                  q: "Quem corrige as redações?",
+                  a: "Professores experientes em discursivas para concursos públicos, com domínio dos critérios das principais bancas (Cebraspe, FGV, FCC, Vunesp e outras). Cada correção é individualizada, com feedback ponto a ponto.",
+                },
+                {
+                  q: "Os planos mensais renovam automaticamente?",
+                  a: "Sim. A assinatura é processada pela Hotmart e renova mensalmente até você cancelar. Você pode cancelar a qualquer momento direto no painel da Hotmart, sem multa nem fidelidade.",
+                },
+                {
+                  q: "Os pacotes de temas têm prazo de acesso?",
+                  a: "Não. Os pacotes de 30 questões (Área Fiscal Geral, SEFAZ-CE e SEFAZ-DF) são pagamento único e o material fica disponível para você baixar e treinar quantas vezes quiser.",
+                },
+                {
+                  q: "Posso pedir reembolso?",
+                  a: "Sim. Pela política da Hotmart, você tem até 7 dias após a compra para solicitar reembolso integral, sem precisar justificar.",
+                },
+                {
+                  q: "Qual a diferença entre o MRA 4 e o MRA 10?",
+                  a: "O MRA 4 oferece 4 redações por mês (1 por semana) — ideal para quem quer constância sem sobrecarga. O MRA 10 oferece 10 redações por mês (2 por semana + 2 bônus), feedback mais profundo e prioridade de correção, para quem busca evolução acelerada.",
+                },
+              ].map((item, i) => (
+                <details
+                  key={i}
+                  className="group bg-white rounded-xl border border-secondary/10 shadow-sm hover:shadow-md transition-shadow overflow-hidden"
+                >
+                  <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 text-secondary font-semibold text-base md:text-lg">
+                    <span className="flex-1">{item.q}</span>
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center transition-transform group-open:rotate-45">
+                      <span className="text-xl leading-none font-light">+</span>
+                    </span>
+                  </summary>
+                  <div className="px-6 pb-6 -mt-1 text-secondary/75 leading-relaxed">
+                    {item.a}
+                  </div>
+                </details>
+              ))}
+            </motion.div>
+          </div>
+        </section>
+
         {/* COMECE A TREINAR GRÁTIS */}
         <section id="contato" className="py-24 border-t border-secondary/10 relative overflow-hidden bg-white">
           <div className="container mx-auto px-4 md:px-6 relative z-10">
