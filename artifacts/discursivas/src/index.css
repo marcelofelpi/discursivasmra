@@ -308,6 +308,38 @@
     @apply hidden;
   }
 
+  /* Gold shimmer effect on hover for premium CTAs */
+  .btn-gold-shine {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .btn-gold-shine::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -150%;
+    height: 100%;
+    width: 75%;
+    background: linear-gradient(
+      120deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.55) 50%,
+      transparent 100%
+    );
+    transform: skewX(-20deg);
+    transition: left 0.7s ease;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .btn-gold-shine:hover::before {
+    left: 150%;
+  }
+  .btn-gold-shine > * {
+    position: relative;
+    z-index: 2;
+  }
+
   /* Placeholder styling for contentEditable div */
   [contenteditable][data-placeholder]:empty::before {
     content: attr(data-placeholder);

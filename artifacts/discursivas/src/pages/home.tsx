@@ -1,8 +1,16 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";
-import { Clock, BookOpen, PenTool, CheckCircle2, Medal, ChevronRight } from "lucide-react";
+import { Clock, BookOpen, PenTool, CheckCircle2, Medal, ChevronRight, Scale, Sparkles, ShieldCheck } from "lucide-react";
 import { SiInstagram, SiTelegram } from "react-icons/si";
+
+const HOTMART_LINKS = {
+  mra4: "https://pay.hotmart.com/M105532348T",
+  mra10: "https://pay.hotmart.com/E105549884C",
+  fiscalGeral: "https://pay.hotmart.com/G105549365R",
+  sefazCe: "https://pay.hotmart.com/G105549365R",
+  sefazDf: "https://pay.hotmart.com/F105549700L",
+};
 
 // @ts-ignore
 import logoImg from "@assets/WhatsApp_Image_2026-04-26_at_13.19.16_1777220443516.jpeg";
@@ -36,10 +44,11 @@ export default function Home() {
           </a>
           <nav className="hidden md:flex items-center gap-8">
             <a href="#planos" className="text-sm font-medium text-secondary/80 hover:text-primary transition-colors">Planos</a>
+            <a href="#pacotes" className="text-sm font-medium text-secondary/80 hover:text-primary transition-colors">Pacotes</a>
             <a href="#como-funciona" className="text-sm font-medium text-secondary/80 hover:text-primary transition-colors">Como Funciona</a>
             <a href="#contato" className="text-sm font-medium text-secondary/80 hover:text-primary transition-colors">Contato</a>
           </nav>
-          <Button className="hidden md:flex bg-primary text-white hover:bg-primary/90 font-semibold px-6 shadow-sm shadow-primary/20 transition-all hover:shadow-md hover:shadow-primary/30 active:scale-95" asChild>
+          <Button className="btn-gold-shine hidden md:flex bg-primary text-secondary hover:bg-primary font-bold px-6 shadow-sm shadow-primary/30 transition-all hover:shadow-md hover:shadow-primary/40 active:scale-95" asChild>
             <a href="#planos">Começar Agora</a>
           </Button>
         </div>
@@ -58,19 +67,19 @@ export default function Home() {
               >
                 <div className="inline-flex items-center rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-sm font-medium text-primary mb-6">
                   <Medal className="mr-2 h-4 w-4" />
-                  Sua vaga decidida nos detalhes
+                  Método Rota da Aprovação
                 </div>
                 <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] text-secondary mb-6">
-                  Aprovação em Concursos: <br/>
-                  <span className="text-primary italic">Sua Discursiva é o Diferencial!</span>
+                  Domine a Discursiva e <br/>
+                  <span className="text-primary italic">Garanta sua Vaga no Fisco</span>
                 </h1>
                 <p className="text-lg md:text-xl text-secondary/70 mb-8 leading-relaxed">
-                  Técnicas validadas por quem entende o caminho da aprovação. Evolua sua escrita com correção profissional.
+                  Correções profissionais, temas inéditos e feedback ponto a ponto no padrão das maiores bancas do país.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Button size="lg" className="bg-primary text-white hover:bg-primary/90 text-lg font-semibold h-14 px-8 shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-1 group" asChild>
+                  <Button size="lg" className="btn-gold-shine bg-primary text-secondary hover:bg-primary text-lg font-bold h-14 px-8 shadow-lg shadow-primary/30 transition-all hover:shadow-xl hover:shadow-primary/40 hover:-translate-y-1 group" asChild>
                     <a href="#planos">
-                      Garantir Vaga Agora
+                      Quero garantir minha vaga
                       <ChevronRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
                     </a>
                   </Button>
@@ -109,6 +118,27 @@ export default function Home() {
                 </div>
               </motion.div>
             </div>
+          </div>
+        </section>
+
+        {/* AUTORIDADE / TURMA DE LANÇAMENTO */}
+        <section className="relative bg-secondary border-y border-primary/20">
+          <div className="container mx-auto px-4 md:px-6 py-8 md:py-10">
+            <motion.div
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 text-center md:text-left"
+            >
+              <div className="flex-shrink-0 inline-flex items-center gap-2 rounded-full bg-primary/15 border border-primary/30 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
+                <Sparkles className="h-4 w-4" />
+                Turma de Lançamento
+              </div>
+              <p className="text-base md:text-lg text-white/90 font-medium leading-relaxed max-w-3xl">
+                Vagas limitadas para garantir um acompanhamento individualizado e profundo em cada correção.
+              </p>
+            </motion.div>
           </div>
         </section>
 
@@ -196,18 +226,22 @@ export default function Home() {
           </div>
         </section>
 
-        {/* PLANOS (CENTERPIECE) */}
+        {/* PLANOS DE CORREÇÃO MENSAL */}
         <section id="planos" className="py-20 md:py-32 bg-gray-50 relative">
           <div className="container mx-auto px-4 md:px-6">
-            <div className="text-center max-w-3xl mx-auto mb-16 md:mb-24">
-              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-secondary mb-6">Escolha o seu caminho para a aprovação</h2>
+            <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-xs font-bold uppercase tracking-widest text-primary mb-5">
+                <PenTool className="h-4 w-4" />
+                Planos de Correção
+              </div>
+              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-secondary mb-6">Escolha o ritmo da sua aprovação</h2>
               <p className="text-lg text-secondary/70 leading-relaxed">
-                Correções cirúrgicas, feedback em áudio e texto, e direcionamento focado na sua banca.
+                Acompanhamento mensal com correções cirúrgicas, feedback ponto a ponto e direcionamento no padrão das maiores bancas do país.
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8 lg:gap-10 max-w-6xl mx-auto">
-              {/* Card A */}
+            <div className="grid md:grid-cols-2 gap-8 lg:gap-10 max-w-5xl mx-auto">
+              {/* MRA 4 - Básico */}
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -217,46 +251,42 @@ export default function Home() {
                 <Card className="relative h-full bg-white border border-secondary/10 shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group">
                   <div className="h-2 w-full bg-secondary/20 group-hover:bg-primary transition-colors"></div>
                   <div className="p-8 flex-grow flex flex-col">
-                    <div className="mb-6 flex justify-between items-start">
-                      <div>
-                        <h3 className="text-2xl font-bold text-secondary font-serif mb-2">Plano Mensal Geral</h3>
-                        <p className="text-sm text-secondary/60 font-medium uppercase tracking-wider">Preparação Contínua</p>
-                      </div>
+                    <div className="mb-6">
+                      <p className="text-xs font-bold text-secondary/50 uppercase tracking-widest mb-2">Plano Básico</p>
+                      <h3 className="text-3xl font-bold text-secondary font-serif">MRA 4</h3>
+                      <p className="text-sm text-secondary/60 font-medium mt-1">Constância semanal para evoluir sem pressão</p>
                     </div>
-                    
-                    <div className="mb-8 flex justify-center">
-                      <div className="relative inline-flex items-center justify-center w-32 h-32 rounded-full border-4 border-primary bg-primary/5 text-secondary shadow-[0_0_20px_rgba(212,175,55,0.3)]">
-                        <div className="text-center">
-                          <span className="block text-xs font-bold text-primary mb-1">APENAS</span>
-                          <span className="block text-xl font-black">R$ 109,90</span>
-                          <span className="block text-xs font-bold text-secondary/60">/mês</span>
-                        </div>
-                      </div>
+
+                    <div className="mb-8 flex items-baseline gap-2">
+                      <span className="text-5xl font-black text-secondary">R$ 59,90</span>
+                      <span className="text-base font-semibold text-secondary/60">/mês</span>
                     </div>
 
                     <ul className="space-y-4 mb-8 flex-grow">
                       <li className="flex items-start">
                         <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-secondary/80 font-medium">10 Redações Completas Corrigidas</span>
+                        <span className="text-secondary/80 font-medium">4 Redações por mês (1 por semana)</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-secondary/80 font-medium">Feedback detalhado e individualizado</span>
+                        <span className="text-secondary/80 font-medium">Feedback detalhado em cada texto</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-secondary/80 font-medium">Análise de estrutura e conteúdo</span>
+                        <span className="text-secondary/80 font-medium">Pontuação no padrão oficial das bancas</span>
                       </li>
                     </ul>
 
-                    <Button className="w-full bg-secondary text-white hover:bg-secondary/90 h-12 text-md font-bold transition-all shadow-md mt-auto">
-                      Comprar Plano Mensal
+                    <Button className="w-full bg-secondary text-white hover:bg-secondary/90 h-12 text-md font-bold transition-all shadow-md mt-auto active:scale-95" asChild>
+                      <a href={HOTMART_LINKS.mra4} target="_blank" rel="noopener noreferrer">
+                        Assinar MRA 4
+                      </a>
                     </Button>
                   </div>
                 </Card>
               </motion.div>
 
-              {/* Card B - Highlighted */}
+              {/* MRA 10 - Premium HIGHLIGHTED */}
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -265,99 +295,222 @@ export default function Home() {
                 className="md:-mt-6 md:mb-6"
               >
                 <Card className="relative h-full bg-secondary border-primary/50 shadow-2xl shadow-primary/20 transition-all duration-300 overflow-hidden flex flex-col group z-10">
-                  <div className="absolute top-0 right-0 bg-primary text-secondary text-xs font-bold px-4 py-1 rounded-bl-lg z-20 uppercase tracking-widest">
-                    Mais Procurado
+                  <div className="absolute top-0 right-0 bg-primary text-secondary text-xs font-black px-4 py-1.5 rounded-bl-lg z-20 uppercase tracking-widest shadow-md">
+                    O Mais Procurado
                   </div>
                   <div className="h-2 w-full bg-primary"></div>
                   <div className="p-8 flex-grow flex flex-col">
                     <div className="mb-6">
-                      <h3 className="text-2xl font-bold text-white font-serif mb-2">Pacote Especial SEFAZ-CE</h3>
-                      <p className="text-sm text-primary font-medium uppercase tracking-wider">Foco Total na Área Fiscal</p>
+                      <p className="text-xs font-bold text-primary uppercase tracking-widest mb-2">Plano Premium</p>
+                      <h3 className="text-3xl font-bold text-white font-serif">MRA 10</h3>
+                      <p className="text-sm text-white/70 font-medium mt-1">Imersão profunda para acelerar sua aprovação</p>
                     </div>
-                    
-                    <div className="mb-8 flex justify-center">
-                      <div className="w-28 h-28 p-2 bg-white/10 rounded-full backdrop-blur-sm border border-white/20 flex items-center justify-center">
-                        <img src={sefazCeImg} alt="Brasão do Ceará" className="w-20 h-20 object-contain drop-shadow-md" />
-                      </div>
+
+                    <div className="mb-8 flex items-baseline gap-2">
+                      <span className="text-5xl font-black text-primary">R$ 109,90</span>
+                      <span className="text-base font-semibold text-white/60">/mês</span>
                     </div>
 
                     <ul className="space-y-4 mb-8 flex-grow">
                       <li className="flex items-start">
                         <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">30 Discursivas Direcionadas</span>
+                        <span className="text-white/90 font-medium">10 Redações por mês (2 por semana + 2 bônus)</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">Temas inéditos e Peças Técnicas</span>
+                        <span className="text-white/90 font-medium">Feedback profundo, ponto a ponto</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">Correção espelhada na banca examinadora</span>
+                        <span className="text-white/90 font-medium">Suporte para evolução rápida</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">Prioridade de atendimento</span>
+                        <span className="text-white/90 font-medium">Prioridade na fila de correção</span>
                       </li>
                     </ul>
 
-                    <Button className="w-full bg-primary text-secondary hover:bg-primary/90 h-14 text-lg font-bold transition-all shadow-lg hover:shadow-primary/30 mt-auto hover:-translate-y-1">
-                      Garantir Pacote SEFAZ-CE
+                    <Button className="btn-gold-shine w-full bg-primary text-secondary hover:bg-primary h-14 text-lg font-bold transition-all shadow-lg hover:shadow-primary/40 mt-auto hover:-translate-y-1" asChild>
+                      <a href={HOTMART_LINKS.mra10} target="_blank" rel="noopener noreferrer">
+                        Assinar MRA 10
+                      </a>
+                    </Button>
+                  </div>
+                </Card>
+              </motion.div>
+            </div>
+          </div>
+        </section>
+
+        {/* PACOTES DE TEMAS */}
+        <section id="pacotes" className="py-20 md:py-28 bg-white relative">
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="text-center max-w-3xl mx-auto mb-14 md:mb-20">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-xs font-bold uppercase tracking-widest text-primary mb-5">
+                <Scale className="h-4 w-4" />
+                Pacotes de Temas
+              </div>
+              <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-secondary mb-6">30 questões práticas para treinar com profundidade</h2>
+              <p className="text-lg text-secondary/70 leading-relaxed">
+                Pacotes avulsos com pagamento único — temas inéditos, peças técnicas e direcionamento por banca.
+              </p>
+              <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1.5 text-sm font-bold text-primary">
+                <Medal className="h-4 w-4" /> Cada pacote por R$ 59,90 — pagamento único
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
+              {/* Área Fiscal Geral */}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.5 }}
+              >
+                <Card className="relative h-full bg-white border border-secondary/10 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col group">
+                  <div className="h-1.5 w-full bg-primary/40 group-hover:bg-primary transition-colors"></div>
+                  <div className="p-7 flex-grow flex flex-col">
+                    <div className="mb-5 flex items-center gap-3">
+                      <div className="flex-shrink-0 w-14 h-14 rounded-xl bg-secondary text-primary flex items-center justify-center shadow-md">
+                        <Scale className="h-7 w-7" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl font-bold text-secondary font-serif leading-tight">Área Fiscal Geral</h3>
+                        <p className="text-xs text-secondary/60 font-medium uppercase tracking-wider mt-0.5">Pacote único</p>
+                      </div>
+                    </div>
+
+                    <div className="mb-6 flex items-baseline gap-2">
+                      <span className="text-3xl font-black text-secondary">R$ 59,90</span>
+                      <span className="text-xs font-semibold text-secondary/60">à vista</span>
+                    </div>
+
+                    <ul className="space-y-3 mb-7 flex-grow">
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">30 temas inéditos da Área Fiscal</span>
+                      </li>
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">Peças técnicas no padrão das bancas</span>
+                      </li>
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">Material para baixar e treinar</span>
+                      </li>
+                    </ul>
+
+                    <Button className="btn-gold-shine w-full bg-primary text-secondary hover:bg-primary h-12 font-bold transition-all shadow-md hover:shadow-primary/30 mt-auto" asChild>
+                      <a href={HOTMART_LINKS.fiscalGeral} target="_blank" rel="noopener noreferrer">
+                        Comprar pacote
+                      </a>
                     </Button>
                   </div>
                 </Card>
               </motion.div>
 
-              {/* Card C - Highlighted */}
+              {/* SEFAZ-CE */}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.5, delay: 0.1 }}
+              >
+                <Card className="relative h-full bg-white border border-secondary/10 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col group">
+                  <div className="h-1.5 w-full bg-primary/40 group-hover:bg-primary transition-colors"></div>
+                  <div className="p-7 flex-grow flex flex-col">
+                    <div className="mb-5 flex items-center gap-3">
+                      <div className="flex-shrink-0 w-14 h-14 rounded-xl bg-white border border-secondary/15 p-1.5 flex items-center justify-center shadow-md">
+                        <img src={sefazCeImg} alt="Brasão do Ceará" className="w-full h-full object-contain" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl font-bold text-secondary font-serif leading-tight">Especial SEFAZ-CE</h3>
+                        <p className="text-xs text-secondary/60 font-medium uppercase tracking-wider mt-0.5">Pacote único</p>
+                      </div>
+                    </div>
+
+                    <div className="mb-6 flex items-baseline gap-2">
+                      <span className="text-3xl font-black text-secondary">R$ 59,90</span>
+                      <span className="text-xs font-semibold text-secondary/60">à vista</span>
+                    </div>
+
+                    <ul className="space-y-3 mb-7 flex-grow">
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">30 discursivas direcionadas para SEFAZ-CE</span>
+                      </li>
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">Espelhadas na banca examinadora</span>
+                      </li>
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">Temas inéditos e peças técnicas</span>
+                      </li>
+                    </ul>
+
+                    <Button className="btn-gold-shine w-full bg-primary text-secondary hover:bg-primary h-12 font-bold transition-all shadow-md hover:shadow-primary/30 mt-auto" asChild>
+                      <a href={HOTMART_LINKS.sefazCe} target="_blank" rel="noopener noreferrer">
+                        Comprar pacote
+                      </a>
+                    </Button>
+                  </div>
+                </Card>
+              </motion.div>
+
+              {/* SEFAZ-DF */}
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className="md:-mt-6 md:mb-6"
               >
-                <Card className="relative h-full bg-secondary border-primary/50 shadow-2xl shadow-primary/20 transition-all duration-300 overflow-hidden flex flex-col group z-10">
-                  <div className="absolute top-0 right-0 bg-primary/20 text-primary text-xs font-bold px-4 py-1 rounded-bl-lg z-20 uppercase tracking-widest border-b border-l border-primary/30">
-                    Especializado
-                  </div>
-                  <div className="h-2 w-full bg-primary"></div>
-                  <div className="p-8 flex-grow flex flex-col">
-                    <div className="mb-6">
-                      <h3 className="text-2xl font-bold text-white font-serif mb-2">Pacote Especial SEFAZ-DF</h3>
-                      <p className="text-sm text-primary font-medium uppercase tracking-wider">Foco Total na Área Fiscal</p>
-                    </div>
-                    
-                    <div className="mb-8 flex justify-center">
-                      <div className="w-28 h-28 p-2 bg-white/10 rounded-full backdrop-blur-sm border border-white/20 flex items-center justify-center">
-                        <img src={sefazDfImg} alt="Brasão do Distrito Federal" className="w-20 h-20 object-contain drop-shadow-md" />
+                <Card className="relative h-full bg-white border border-secondary/10 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col group">
+                  <div className="h-1.5 w-full bg-primary/40 group-hover:bg-primary transition-colors"></div>
+                  <div className="p-7 flex-grow flex flex-col">
+                    <div className="mb-5 flex items-center gap-3">
+                      <div className="flex-shrink-0 w-14 h-14 rounded-xl bg-white border border-secondary/15 p-1.5 flex items-center justify-center shadow-md">
+                        <img src={sefazDfImg} alt="Brasão do Distrito Federal" className="w-full h-full object-contain" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl font-bold text-secondary font-serif leading-tight">Especial SEFAZ-DF</h3>
+                        <p className="text-xs text-secondary/60 font-medium uppercase tracking-wider mt-0.5">Pacote único</p>
                       </div>
                     </div>
 
-                    <ul className="space-y-4 mb-8 flex-grow">
-                      <li className="flex items-start">
-                        <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">30 Discursivas Direcionadas</span>
+                    <div className="mb-6 flex items-baseline gap-2">
+                      <span className="text-3xl font-black text-secondary">R$ 59,90</span>
+                      <span className="text-xs font-semibold text-secondary/60">à vista</span>
+                    </div>
+
+                    <ul className="space-y-3 mb-7 flex-grow">
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">30 discursivas direcionadas para SEFAZ-DF</span>
                       </li>
-                      <li className="flex items-start">
-                        <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">Conteúdo focado na Área Fiscal</span>
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">Conteúdo focado na Área Fiscal</span>
                       </li>
-                      <li className="flex items-start">
-                        <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">Simulados com rigor máximo</span>
-                      </li>
-                      <li className="flex items-start">
-                        <CheckCircle2 className="h-5 w-5 text-primary mr-3 shrink-0 mt-0.5" />
-                        <span className="text-white/90 font-medium">Prioridade de atendimento</span>
+                      <li className="flex items-start text-sm">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2.5 shrink-0 mt-0.5" />
+                        <span className="text-secondary/80 font-medium">Simulados com rigor máximo</span>
                       </li>
                     </ul>
 
-                    <Button className="w-full bg-primary text-secondary hover:bg-primary/90 h-14 text-lg font-bold transition-all shadow-lg hover:shadow-primary/30 mt-auto hover:-translate-y-1">
-                      Garantir Pacote SEFAZ-DF
+                    <Button className="btn-gold-shine w-full bg-primary text-secondary hover:bg-primary h-12 font-bold transition-all shadow-md hover:shadow-primary/30 mt-auto" asChild>
+                      <a href={HOTMART_LINKS.sefazDf} target="_blank" rel="noopener noreferrer">
+                        Comprar pacote
+                      </a>
                     </Button>
                   </div>
                 </Card>
               </motion.div>
+            </div>
 
+            <div className="mt-12 flex items-center justify-center gap-2 text-sm text-secondary/60">
+              <ShieldCheck className="h-4 w-4 text-primary" />
+              <span className="font-medium">Pagamento seguro processado pela Hotmart</span>
             </div>
           </div>
         </section>
@@ -374,14 +527,18 @@ export default function Home() {
               </p>
               
               <div className="flex flex-col sm:flex-row justify-center gap-6 relative z-10">
-                <Button size="lg" className="bg-[#0088cc] hover:bg-[#0077b3] text-white border-0 h-16 px-8 text-lg rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all group">
-                  <SiTelegram className="mr-3 w-6 h-6 group-hover:scale-110 transition-transform" />
-                  Entrar no Grupo do Telegram
+                <Button size="lg" className="bg-[#0088cc] hover:bg-[#0077b3] text-white border-0 h-16 px-8 text-lg rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all group" asChild>
+                  <a href="https://t.me/discursivasmra" target="_blank" rel="noopener noreferrer">
+                    <SiTelegram className="mr-3 w-6 h-6 group-hover:scale-110 transition-transform" />
+                    Entrar no Grupo do Telegram
+                  </a>
                 </Button>
                 
-                <Button size="lg" variant="outline" className="bg-white/10 hover:bg-white/20 border-white/20 text-white h-16 px-8 text-lg rounded-xl backdrop-blur-sm transition-all group">
-                  <SiInstagram className="mr-3 w-6 h-6 group-hover:scale-110 transition-transform" />
-                  Seguir @discursivasmra
+                <Button size="lg" variant="outline" className="bg-white/10 hover:bg-white/20 border-white/20 text-white h-16 px-8 text-lg rounded-xl backdrop-blur-sm transition-all group" asChild>
+                  <a href="https://instagram.com/discursivasmra" target="_blank" rel="noopener noreferrer">
+                    <SiInstagram className="mr-3 w-6 h-6 group-hover:scale-110 transition-transform" />
+                    Seguir @discursivasmra
+                  </a>
                 </Button>
               </div>
             </div>
@@ -408,15 +565,15 @@ export default function Home() {
             </div>
             
             <div className="text-center md:text-right">
-              <p className="text-sm font-medium mb-2">By Giulio Cercato - Family Business</p>
+              <p className="text-sm font-medium mb-2 text-white/90">Por Giulio Cercato — Empresa Familiar</p>
               <p className="text-xs opacity-70">&copy; {new Date().getFullYear()} Método Rota da Aprovação. Todos os direitos reservados.</p>
             </div>
             
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-secondary transition-colors">
+              <a href="https://instagram.com/discursivasmra" target="_blank" rel="noopener noreferrer" aria-label="Instagram @discursivasmra" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-secondary transition-colors">
                 <SiInstagram className="w-5 h-5" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#0088cc] hover:text-white transition-colors">
+              <a href="#contato" aria-label="Telegram" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#0088cc] hover:text-white transition-colors">
                 <SiTelegram className="w-5 h-5" />
               </a>
             </div>
