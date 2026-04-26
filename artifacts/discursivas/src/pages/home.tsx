@@ -87,7 +87,7 @@ export default function Home() {
                       </div>
                     ))}
                   </div>
-                  <p>Correção individualizada por especialistas</p>
+                  <p>Correção individualizada por professores experientes</p>
                 </div>
               </motion.div>
               
