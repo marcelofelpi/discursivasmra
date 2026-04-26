@@ -65,7 +65,7 @@ export default function Home() {
                   <span className="text-primary italic">Sua Discursiva é o Diferencial!</span>
                 </h1>
                 <p className="text-lg md:text-xl text-secondary/70 mb-8 leading-relaxed">
-                  A prova objetiva te coloca no jogo. A discursiva decide quem entra. Domine a técnica, aprofunde o conteúdo e garanta sua nomeação com quem já guiou dezenas de candidatos à aprovação.
+                  Técnicas validadas por quem entende o caminho da aprovação. Evolua sua escrita com correção profissional.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Button size="lg" className="bg-primary text-white hover:bg-primary/90 text-lg font-semibold h-14 px-8 shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-1 group" asChild>
@@ -87,7 +87,7 @@ export default function Home() {
                       </div>
                     ))}
                   </div>
-                  <p>Junte-se a dezenas de alunos aprovados</p>
+                  <p>Correção individualizada por especialistas</p>
                 </div>
               </motion.div>
               
