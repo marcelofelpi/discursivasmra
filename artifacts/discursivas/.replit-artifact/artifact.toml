@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Discursivas - Método Rota da Aprovação"
+version = "1.0.0"
+id = "artifacts/discursivas"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25325
+
+[services.development]
+run = "pnpm --filter @workspace/discursivas run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/discursivas", "run", "build" ]
+publicDir = "artifacts/discursivas/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25325"
+BASE_PATH = "/"

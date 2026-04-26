@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "sMmTDmRjrs8Sql_gnskT2"
+uri = "file://artifacts/discursivas/src/assets/images/hero.png"
+type = "image"
+title = "candidate studying quietly"
+
+[[generated]]
+id = "fe7mj0FxyGgD3XPwlMZCG"
+uri = "file://artifacts/discursivas/src/assets/images/reflective-man.png"
+type = "image"
+title = "thoughtful man studying"
+
+[[generated]]
+id = "3UFe3Madh1egrexhS6wYO"
+uri = "file://artifacts/discursivas/src/assets/images/sefaz-ce.png"
+type = "image"
+title = "SEFAZ CE coat of arms"
+
+[[generated]]
+id = "jUV1Po0XhLPRbtSDJEp7A"
+uri = "file://artifacts/discursivas/src/assets/images/sefaz-df.png"
+type = "image"
+title = "SEFAZ DF coat of arms"

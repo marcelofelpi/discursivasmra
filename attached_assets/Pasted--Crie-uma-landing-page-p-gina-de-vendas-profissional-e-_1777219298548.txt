@@ -1,0 +1,23 @@
+"Crie uma landing page (página de vendas) profissional e moderna para o meu negócio de correção de redações para concursos, chamada 'Discursivas'. Uma página deve usar um design limpo com cores branca, azul escuro e dourado (como no logo dos prints).
+
+A tum deve ter:
+
+Cabeçalho: Com o logo 'Discursivas: Método Rota da Aprovação' e links simples (ex: Planos, Como Funciona, Contato).
+
+Seção Principal: Um título chamativo como 'Aprovação em Concursos: Sua Discursiva é o Diferencial!' com um subtítulo curto e um botão grande escrito 'Garantir Vaga Agora'.
+
+Seção 'Por que treinar?': Use a ideia do post com o homem pensando e ícones para mostrar as dificuldades (tempo, conteúdo, estrutura) e como o método resolver. Título: 'Você está realmente preparado para a discursiva?'.
+
+Seção de Planos (A mais importante!): Crie cartões ou caixas destacadas para os seguintes planos, com base nas estampas:
+
+Plano Mensal Geral: Com os detalhes '10 Redações Completas Corrigidas', 'Feedback detalhado e individualizado', 'Preço: R$ 109,90/mês apenas'. Botão 'Comprar Plano Mensal'. Use um selo dourado para o preço.
+
+Pacote Especial SEFAZ-CE: Título destacado, detalhe '30 Discursivas Direcionadas', 'Temas inéditos e Peças Técnicas', ícone do brasão do CE. Botão 'Garantir Pacote SEFAZ-CE'.
+
+Pacote Especial SEFAZ-DF: Título destacado, detalhe '30 Discursivas Direcionadas', 'Conteúdo focado na Área Fiscal', ícone do brasão do DF. Botão 'Garantir Pacote SEFAZ-DF'.
+
+Seção de Conteúdo Gratuito: Use o post do Telegram. Título: 'Comece a Treinar Grátis!', com ícones do Instagram (@discursivasmra) e Telegram. Descrição: 'Entre no nosso Telegram para temas gratuitos, materiais e dicas exclusivas.'.
+
+Rodapé: Repita o logo e adicione 'By Giulio Cercato - Family Business' e link para o Instagram.
+
+Use HTML, CSS e um pouco de JavaScript para deixar os botões com efeito ao passar o mouse. Inclui imagens ou ícones de alta qualidade que representam livros, canetas, medalhas douradas e brasões estaduais nos planos.
