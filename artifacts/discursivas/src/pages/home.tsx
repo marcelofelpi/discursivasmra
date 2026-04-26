@@ -528,7 +528,7 @@ export default function Home() {
               
               <div className="flex flex-col sm:flex-row justify-center gap-6 relative z-10">
                 <Button size="lg" className="bg-[#0088cc] hover:bg-[#0077b3] text-white border-0 h-16 px-8 text-lg rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all group" asChild>
-                  <a href="https://t.me/discursivasmra" target="_blank" rel="noopener noreferrer">
+                  <a href="https://t.me/afocomentadooficial" target="_blank" rel="noopener noreferrer">
                     <SiTelegram className="mr-3 w-6 h-6 group-hover:scale-110 transition-transform" />
                     Entrar no Grupo do Telegram
                   </a>
@@ -602,7 +602,7 @@ export default function Home() {
               <a href="https://instagram.com/discursivasmra" target="_blank" rel="noopener noreferrer" aria-label="Instagram @discursivasmra" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-secondary transition-colors">
                 <SiInstagram className="w-5 h-5" />
               </a>
-              <a href="#contato" aria-label="Telegram" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#0088cc] hover:text-white transition-colors">
+              <a href="https://t.me/afocomentadooficial" target="_blank" rel="noopener noreferrer" aria-label="Telegram" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#0088cc] hover:text-white transition-colors">
                 <SiTelegram className="w-5 h-5" />
               </a>
             </div>
