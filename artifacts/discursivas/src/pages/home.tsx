@@ -543,7 +543,7 @@ export default function Home() {
                 },
                 {
                   q: "Como envio minha redação para correção?",
-                  a: "Após a contratação, você recebe as instruções por e-mail e pelo WhatsApp. As redações podem ser enviadas digitadas ou em foto/PDF do manuscrito — exatamente como você fará na prova.",
+                  a: "Todas as instruções de envio estão dentro do material entregue após a contratação, com o passo a passo completo para mandar sua redação. Você pode enviá-la digitada ou em foto/PDF do manuscrito — exatamente como fará na prova.",
                 },
                 {
                   q: "Quem corrige as redações?",
