@@ -1,8 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";
-import { Clock, BookOpen, PenTool, CheckCircle2, Medal, ChevronRight, Scale, Sparkles, ShieldCheck } from "lucide-react";
-import { SiInstagram, SiTelegram } from "react-icons/si";
+import { Clock, BookOpen, PenTool, CheckCircle2, Medal, ChevronRight, Scale, Sparkles, ShieldCheck, Mail } from "lucide-react";
+import { SiInstagram, SiTelegram, SiWhatsapp } from "react-icons/si";
 
 const HOTMART_LINKS = {
   mra4: "https://pay.hotmart.com/M105532348T",
@@ -71,7 +71,7 @@ export default function Home() {
                 </div>
                 <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] text-secondary mb-6">
                   Domine a Discursiva e <br/>
-                  <span className="text-primary italic">Garanta sua Vaga no Fisco</span>
+                  <span className="text-primary italic">Garanta sua Vaga no Concurso dos Sonhos</span>
                 </h1>
                 <p className="text-lg md:text-xl text-secondary/70 mb-8 leading-relaxed">
                   Correções profissionais, temas inéditos e feedback ponto a ponto no padrão das maiores bancas do país.
@@ -540,6 +540,35 @@ export default function Home() {
                     Seguir @discursivasmra
                   </a>
                 </Button>
+              </div>
+
+              <div className="mt-12 pt-10 border-t border-white/10 relative z-10">
+                <p className="text-sm font-bold uppercase tracking-widest text-primary mb-6">Fale direto com a gente</p>
+                <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6">
+                  <a
+                    href="https://wa.me/5561982288445"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-3 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/40 px-5 py-3 text-white transition-all hover:-translate-y-0.5"
+                  >
+                    <SiWhatsapp className="w-5 h-5 text-[#25D366] group-hover:scale-110 transition-transform" />
+                    <div className="text-left leading-tight">
+                      <div className="text-[0.65rem] font-bold uppercase tracking-widest text-white/60">WhatsApp</div>
+                      <div className="text-base font-semibold">(61) 98228-8445</div>
+                    </div>
+                  </a>
+
+                  <a
+                    href="mailto:mradiscursivas@gmail.com"
+                    className="group inline-flex items-center gap-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 px-5 py-3 text-white transition-all hover:-translate-y-0.5"
+                  >
+                    <Mail className="w-5 h-5 text-primary group-hover:scale-110 transition-transform" />
+                    <div className="text-left leading-tight">
+                      <div className="text-[0.65rem] font-bold uppercase tracking-widest text-white/60">E-mail</div>
+                      <div className="text-base font-semibold">mradiscursivas@gmail.com</div>
+                    </div>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
