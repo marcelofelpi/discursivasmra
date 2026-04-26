@@ -5,6 +5,8 @@ import { Clock, BookOpen, PenTool, CheckCircle2, Medal, ChevronRight } from "luc
 import { SiInstagram, SiTelegram } from "react-icons/si";
 
 // @ts-ignore
+import logoImg from "@assets/WhatsApp_Image_2026-04-26_at_13.19.16_1777220443516.jpeg";
+// @ts-ignore
 import heroImg from "@/assets/images/hero.png";
 // @ts-ignore
 import reflectiveManImg from "@/assets/images/reflective-man.png";
@@ -19,10 +21,17 @@ export default function Home() {
       {/* HEADER */}
       <header className="sticky top-0 z-50 w-full border-b border-secondary/10 bg-white/80 backdrop-blur-md">
         <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-          <div className="flex flex-col">
-            <span className="font-serif text-2xl font-bold text-secondary tracking-tight">Discursivas</span>
-            <span className="text-[0.65rem] font-bold uppercase tracking-widest text-primary">Método Rota da Aprovação</span>
-          </div>
+          <a href="#" className="flex items-center gap-3" aria-label="Discursivas - Método Rota da Aprovação">
+            <img
+              src={logoImg}
+              alt="Logotipo Discursivas - Método Rota da Aprovação"
+              className="h-14 w-14 md:h-16 md:w-16 object-contain"
+            />
+            <div className="flex flex-col leading-tight">
+              <span className="font-serif text-xl md:text-2xl font-bold text-secondary tracking-tight">Discursivas</span>
+              <span className="text-[0.6rem] md:text-[0.65rem] font-bold uppercase tracking-widest text-primary">Método Rota da Aprovação</span>
+            </div>
+          </a>
           <nav className="hidden md:flex items-center gap-8">
             <a href="#planos" className="text-sm font-medium text-secondary/80 hover:text-primary transition-colors">Planos</a>
             <a href="#como-funciona" className="text-sm font-medium text-secondary/80 hover:text-primary transition-colors">Como Funciona</a>
@@ -382,9 +391,18 @@ export default function Home() {
       <footer className="bg-secondary text-white/60 py-12 border-t border-white/10">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-            <div className="flex flex-col items-center md:items-start">
-              <span className="font-serif text-2xl font-bold text-white tracking-tight mb-1">Discursivas</span>
-              <span className="text-[0.65rem] font-bold uppercase tracking-widest text-primary">Método Rota da Aprovação</span>
+            <div className="flex items-center gap-3">
+              <div className="rounded-lg bg-white p-1.5 shadow-md shadow-black/20">
+                <img
+                  src={logoImg}
+                  alt="Logotipo Discursivas - Método Rota da Aprovação"
+                  className="h-14 w-14 object-contain"
+                />
+              </div>
+              <div className="flex flex-col items-start leading-tight">
+                <span className="font-serif text-2xl font-bold text-white tracking-tight">Discursivas</span>
+                <span className="text-[0.65rem] font-bold uppercase tracking-widest text-primary">Método Rota da Aprovação</span>
+              </div>
             </div>
             
             <div className="text-center md:text-right">
