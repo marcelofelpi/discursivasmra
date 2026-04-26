@@ -23,12 +23,16 @@ export default function Home() {
       {/* HEADER */}
       <header className="sticky top-0 z-50 w-full border-b border-secondary/10 bg-white/80 backdrop-blur-md">
         <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-          <a href="#" className="flex items-center" aria-label="Discursivas - Método Rota da Aprovação">
+          <a href="#" className="flex items-center gap-3" aria-label="Discursivas - Método Rota da Aprovação">
             <img
               src={logoMark}
               alt="Discursivas"
               className="h-14 md:h-16 w-auto object-contain"
             />
+            <div className="flex flex-col leading-tight">
+              <span className="font-serif text-xl md:text-2xl font-bold text-secondary tracking-tight">Discursivas</span>
+              <span className="text-[0.6rem] md:text-[0.65rem] font-bold uppercase tracking-widest text-primary">Método Rota da Aprovação</span>
+            </div>
           </a>
           <nav className="hidden md:flex items-center gap-8">
             <a href="#planos" className="text-sm font-medium text-secondary/80 hover:text-primary transition-colors">Planos</a>
