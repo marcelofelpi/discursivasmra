@@ -664,7 +664,6 @@ export default function Home() {
             </div>
             
             <div className="text-center md:text-right">
-              <p className="text-sm font-medium mb-2 text-white/90">Por Giulio Cercato — Empresa Familiar</p>
               <p className="text-xs opacity-70">&copy; {new Date().getFullYear()} Método Rota da Aprovação. Todos os direitos reservados.</p>
             </div>
             
