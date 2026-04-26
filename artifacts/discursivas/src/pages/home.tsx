@@ -555,7 +555,7 @@ export default function Home() {
                 },
                 {
                   q: "Os pacotes de temas têm prazo de acesso?",
-                  a: "Sim. Os pacotes de 30 questões (Área Fiscal Geral, SEFAZ-CE e SEFAZ-DF) são pagamento único e ficam disponíveis por 30 dias a partir da contratação, tempo suficiente para você baixar, treinar e enviar suas redações para correção.",
+                  a: "Sim. Os pacotes de 30 questões são pagamento único e ficam disponíveis por 30 dias a partir da contratação, tempo suficiente para você baixar, treinar e enviar suas redações para correção.",
                 },
                 {
                   q: "Posso pedir reembolso?",
