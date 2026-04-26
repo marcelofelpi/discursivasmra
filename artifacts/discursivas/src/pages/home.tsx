@@ -551,7 +551,7 @@ export default function Home() {
                 },
                 {
                   q: "Os planos mensais renovam automaticamente?",
-                  a: "Sim. A assinatura é processada pela Hotmart e renova mensalmente até você cancelar. Você pode cancelar a qualquer momento direto no painel da Hotmart, sem multa nem fidelidade.",
+                  a: "Não. O pagamento é único: você paga uma única vez e libera o acesso ao plano contratado, sem renovação automática e sem cobranças recorrentes. Além disso, os materiais são atualizados sempre que sai o edital do concurso, para que você treine com temas alinhados à banca e à prova mais atual.",
                 },
                 {
                   q: "Os pacotes de temas têm prazo de acesso?",
